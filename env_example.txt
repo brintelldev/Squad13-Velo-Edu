@@ -1,0 +1,9 @@
+# Configuração da API OpenAI
+# Copie este arquivo para .env e adicione sua chave de API
+
+OPENAI_API_KEY=sua_chave_api_aqui
+
+# Opcional: Configurações do modelo
+# OPENAI_MODEL=gpt-4o-mini
+# OPENAI_TEMPERATURE=0.3
+
